@@ -2,6 +2,7 @@ public class FrogSimulation
 {
     /** Distance, in inches, from the starting position to the goal. */
     private int goalDistance;
+    
     /** Maximum number of hops allowed to reach the goal. */
     private int maxHops;
 
